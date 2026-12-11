@@ -1,4 +1,168 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "InfoSec 2022",
+          "path": "competitions/infosec/2022",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-001",
+                  "name": "Love_and_Matrices",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/001-love-and-matrices",
+                  "slug": "001-love-and-matrices"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-002",
+                  "name": "Never_gets_old",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/002-never-gets-old",
+                  "slug": "002-never-gets-old"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-003",
+                  "name": "QR_code",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/003-qr-code",
+                  "slug": "003-qr-code"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-004",
+                  "name": "Vernam",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/004-vernam",
+                  "slug": "004-vernam"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-005",
+                  "name": "double_G",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/005-double-g",
+                  "slug": "005-double-g"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-006",
+                  "name": "evil_fibonacci",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/006-evil-fibonacci",
+                  "slug": "006-evil-fibonacci"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-007",
+                  "name": "factorization_O1",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/007-factorization-o1",
+                  "slug": "007-factorization-o1"
+                },
+                {
+                  "category": "crypto",
+                  "id": "infosec-2022-main-crypto-008",
+                  "name": "zero_hash",
+                  "path": "competitions/infosec/2022/rounds/main/crypto/008-zero-hash",
+                  "slug": "008-zero-hash"
+                },
+                {
+                  "category": "eth",
+                  "id": "infosec-2022-main-eth-001",
+                  "name": "BadTR4des",
+                  "path": "competitions/infosec/2022/rounds/main/eth/001-badtr4des",
+                  "slug": "001-badtr4des"
+                },
+                {
+                  "category": "eth",
+                  "id": "infosec-2022-main-eth-002",
+                  "name": "Destroy_this",
+                  "path": "competitions/infosec/2022/rounds/main/eth/002-destroy-this",
+                  "slug": "002-destroy-this"
+                },
+                {
+                  "category": "eth",
+                  "id": "infosec-2022-main-eth-003",
+                  "name": "Guesser",
+                  "path": "competitions/infosec/2022/rounds/main/eth/003-guesser",
+                  "slug": "003-guesser"
+                },
+                {
+                  "category": "eth",
+                  "id": "infosec-2022-main-eth-004",
+                  "name": "Master",
+                  "path": "competitions/infosec/2022/rounds/main/eth/004-master",
+                  "slug": "004-master"
+                },
+                {
+                  "category": "eth",
+                  "id": "infosec-2022-main-eth-005",
+                  "name": "YcnarteerLoans",
+                  "path": "competitions/infosec/2022/rounds/main/eth/005-ycnarteerloans",
+                  "slug": "005-ycnarteerloans"
+                },
+                {
+                  "category": "pwn",
+                  "id": "infosec-2022-main-pwn-001",
+                  "name": "Secure_PassStoreV1",
+                  "path": "competitions/infosec/2022/rounds/main/pwn/001-secure-passstorev1",
+                  "slug": "001-secure-passstorev1"
+                },
+                {
+                  "category": "pwn",
+                  "id": "infosec-2022-main-pwn-002",
+                  "name": "Secure_PassStoreV2",
+                  "path": "competitions/infosec/2022/rounds/main/pwn/002-secure-passstorev2",
+                  "slug": "002-secure-passstorev2"
+                },
+                {
+                  "category": "pwn",
+                  "id": "infosec-2022-main-pwn-003",
+                  "name": "Simple_booooof",
+                  "path": "competitions/infosec/2022/rounds/main/pwn/003-simple-booooof",
+                  "slug": "003-simple-booooof"
+                },
+                {
+                  "category": "rev",
+                  "id": "infosec-2022-main-rev-001",
+                  "name": "Authenticator",
+                  "path": "competitions/infosec/2022/rounds/main/rev/001-authenticator",
+                  "slug": "001-authenticator"
+                },
+                {
+                  "category": "rev",
+                  "id": "infosec-2022-main-rev-002",
+                  "name": "IoT_Manager",
+                  "path": "competitions/infosec/2022/rounds/main/rev/002-iot-manager",
+                  "slug": "002-iot-manager"
+                },
+                {
+                  "category": "rev",
+                  "id": "infosec-2022-main-rev-003",
+                  "name": "Power",
+                  "path": "competitions/infosec/2022/rounds/main/rev/003-power",
+                  "slug": "003-power"
+                },
+                {
+                  "category": "rev",
+                  "id": "infosec-2022-main-rev-004",
+                  "name": "Protected",
+                  "path": "competitions/infosec/2022/rounds/main/rev/004-protected",
+                  "slug": "004-protected"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/infosec/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "infosec",
+      "name": "InfoSec",
+      "path": "competitions/infosec"
+    }
+  ],
   "schema_version": "1.0"
 }
