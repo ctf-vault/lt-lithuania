@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: infosec-ctf
+name: InfoSec
+country: LT
+organizer:
+  name: InfoSec CTFs
+  website: null
+website: https://wearecommunity.io/events/information-security-ctf-2022
+description: InfoSec is a capture-the-flag competition organised by InfoSec CTFs. The archive contains 1 edition(s), from 2022 to 2022.
+metadata:
+  established_year: 2022
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/871/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1823
+  url: https://ctftime.org/event/1823/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InfoSec
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: infosec-ctf-2022
+competition_id: infosec-ctf
+year: 2022
+name: InfoSec 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-12-03'
+  end: '2022-12-04'
+statistics:
+  participant_count: 53
+  challenge_count: null
+references:
+- title: CTFtime event 1823
+  url: https://ctftime.org/event/1823/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InfoSec/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
